@@ -1,0 +1,75 @@
+#iseseisev {
+    width: 620px;
+    height: 360px;
+    border: 1px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    left: 20%;
+    top: 100px;
+    position: absolute;
+}
+
+#iseseisev td {
+    border: 1px solid black;
+}
+
+#iseseisev tr:nth-child(1) {
+    height: 80px;
+}
+
+#iseseisev tr:nth-child(2) {
+    height: 90px;
+}
+
+#iseseisev tr:nth-child(3) {
+    height: 100px;
+}
+
+#iseseisev tr:nth-child(4) {
+    height: 90px;
+}
+
+
+#iseseisev tr:nth-child(1) td:nth-child(1) {
+    background-color: lawngreen;
+    width: 180px;
+}
+
+#iseseisev tr:nth-child(1) td:nth-child(2) {
+    background-color: #deadface;
+    width: 260px;
+}
+#iseseisev tr:nth-child(1) td:nth-child(3) {
+    background-color: rgba(29, 57, 27, 0.81);
+    width: 180px;
+}
+
+#iseseisev tr:nth-child(2) td:nth-child(1) {
+    background-color: lavenderblush;
+    width: 180px;
+}
+
+#iseseisev tr:nth-child(2) td:nth-child(2) {
+    background-color: lemonchiffon;
+    width: 180px;
+}
+
+
+#iseseisev tr:nth-child(3) td:nth-child(1) {
+    background-color: lightcoral;
+    width: 120px;
+}
+
+#iseseisev tr:nth-child(3) td:nth-child(2) {
+    background-color: lightcyan;
+    width: 140px;
+}
+
+#iseseisev tr:nth-child(3) td:nth-child(3) {
+    background-color: lightsalmon;
+    width: 180px;
+}
+
+#iseseisev tr:nth-child(4) td:nth-child(1) {
+    background-color: lightseagreen;
+}
