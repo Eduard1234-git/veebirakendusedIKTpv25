@@ -4,21 +4,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JS: Objektid ja meetodid - Eduard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
 <body>
-    <h1>JS: Objektid ja meetodid</h1>
-    <p><a href="../tood.html">Tagasi tehtud tööde juurde</a></p>
-    <p>Objekt hoiab seotud andmeid. Omadus on näiteks raamatu pealkiri.
-    Meetod on objekti funktsioon. this viitab siin objektile, mille meetodit kutsume.</p>
-    <h2>Raamat ja raamatukogu</h2>
-    <p>Muudan raamatu aastat ja lisan raamatukokku uue raamatu.
-    forEach kuvab raamatud, push lisab raamatu ja filter otsib sobivad raamatud.
-    length annab raamatute arvu.</p>
-    <p>Minu meetod leiaAutoriRaamatud leiab ühe autori raamatud.
-    Aasta 2000 ei lähe pärast 2000. aastat ilmunud raamatute hulka.</p>
-    <p>Tulemused on siin ja brauseri konsoolis.</p>
-    <div id="vastus"></div>
-    <p><a href="script.js">Vaata JavaScripti koodi</a></p>
-    <script src="script.js"></script>
+<p><a href="../tood.html">Tagasi tehtud tööde juurde</a></p>
+<h1>JS: Objektid ja meetodid</h1>
+<p>Kõik tulemused kuvatakse lehel ja ka brauseri konsoolis (F12).</p>
+
+<section id="raamat">
+    <h2>Raamat</h2>
+    <input type="button" value="Raamatu kirjeldus" onclick="raamat.kuvaKirjeldus()">
+    <div id="vastus1"></div>
+
+    <label for="uusAasta">Uus väljaandmise aasta:</label>
+    <input type="number" id="uusAasta" value="2020">
+    <input type="button" value="Muuda aastat" onclick="raamat.muudaAasta()">
+    <div id="vastus2"></div>
+</section>
+
+<section id="raamatukogu">
+    <h2>Raamatukogu</h2>
+    <input type="button" value="Kuva kõik raamatud" onclick="raamatukogu.kuvaRaamatud()">
+    <div id="vastus3"></div>
+
+    <h3>Lisa uus raamat</h3>
+    <label for="pealkiri">Pealkiri:</label>
+    <input type="text" id="pealkiri"><br>
+    <label for="autor">Autor:</label>
+    <input type="text" id="autor"><br>
+    <label for="aasta">Aasta:</label>
+    <input type="number" id="aasta"><br>
+    <input type="button" value="Lisa raamat" onclick="raamatukogu.lisaRaamat()">
+    <div id="vastus4"></div>
+
+    <input type="button" value="Raamatute koguarv" onclick="raamatukogu.raamatuteArv()">
+    <div id="vastus5"></div>
+
+    <input type="button" value="Pärast 2000. aastat" onclick="raamatukogu.parast2000()">
+    <div id="vastus6"></div>
+
+    <h3>Minu meetodid</h3>
+    <p><b>otsiRaamat()</b> otsib raamatut pealkirja järgi. Kasutab meetodit find, mis leiab esimese sobiva raamatu.</p>
+    <label for="otsing">Pealkiri:</label>
+    <input type="text" id="otsing">
+    <input type="button" value="Otsi raamatut" onclick="raamatukogu.otsiRaamat()">
+    <div id="vastus7"></div>
+
+    <p><b>sorteeriAasta()</b> sorteerib raamatud väljaandmise aasta järgi (vanemad enne). Kasutab meetodit sort.</p>
+    <input type="button" value="Sorteeri aasta järgi" onclick="raamatukogu.sorteeriAasta()">
+</section>
 </body>
 </html>
